@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-12-15)
 
 - The plugin works with Lektor 3.3 and 3.4 again (hooks now accept `**extra`), on Python 3.10 or newer
 - A missing `live_chat_code` no longer stops Lektor from starting. You get a warning and `render_tawk()` outputs nothing
